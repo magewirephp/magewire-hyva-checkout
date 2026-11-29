@@ -8,8 +8,8 @@ This is the Hyvä Checkout-specific compatibility layer for [Magewire](https://g
 
 ## Requirements
 
-- `magewirephp/magewire` `>=3.7`
-- `magewirephp/magewire-hyva-theme`
+- `magewirephp/magewire` `~3.7.2 || ~3.8.0`
+- `magewirephp/magewire-hyva-theme` `^3.1.3`
 - `Hyva_Theme`
 - `Hyva_Checkout`
 
